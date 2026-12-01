@@ -7,7 +7,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-manvendrakumar.com-FF6B35?style=for-the-badge&labelColor=0E0E18)](https://manvendrakumar.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-manvendrax7-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0E0E18)](https://linkedin.com/in/manvendrax7)
 [![Book a Call](https://img.shields.io/badge/Book_a_Call-30_min-00D4FF?style=for-the-badge&labelColor=0E0E18)](https://cal.com/manvendrakumar/30min)
-[![Email](https://img.shields.io/badge/Email-mkworkingx7-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0E0E18)](mailto:mkworkingx7@gmail.com)
+[![Email](https://img.shields.io/badge/Email-manvendrakumar074-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0E0E18)](mailto:manvendrakumar074@gmail.com)
 
 ![Open to roles](https://img.shields.io/badge/Status-Open_to_Senior_AI_PM_Roles-00E5A0?style=flat-square&labelColor=0E0E18)
 ![Work authorization](https://img.shields.io/badge/US_Work_Auth-STEM_OPT_through_Feb_2028-7B2FFF?style=flat-square&labelColor=0E0E18)
@@ -26,10 +26,13 @@ I'm **Manvendra Kumar**, a Product Manager focused on **AI + operations platform
 
 | | Focus | What I'm building / leading |
 |---|---|---|
-| **Product** | **Product Manager — Discovery Analytics** | AI-enabled product and operations platforms from discovery through delivery |
+| **Banking & Markets** | **Analyst, Prime Clearing Middle Office — Goldman Sachs** | Trade processing and operational controls in Global Banking & Markets |
 | **Healthcare AI** | **Founder — CareBow** | Family healthcare companion combining care services, safety workflows, and AI health guidance |
 | **Product OS** | **ProductJarvis** | AI product operating system for PRDs, ticket generation, decision memory, digests, and intent routing |
 | **Agentic Growth** | **Mopshy GrowthOS** | Multi-agent growth system with shared memory, measurable runs, and explicit human approval gates |
+
+
+Previously: Product Manager at Discovery Analytics (through October 2026).
 
 ---
 
@@ -155,7 +158,7 @@ I write about **agentic AI, human-in-the-loop architecture, product discovery, p
 
 ### Build something useful. Measure whether it worked. Improve the system.
 
-[Portfolio](https://manvendrakumar.com) · [LinkedIn](https://linkedin.com/in/manvendrax7) · [Book a call](https://cal.com/manvendrakumar/30min) · [Email](mailto:mkworkingx7@gmail.com)
+[Portfolio](https://manvendrakumar.com) · [LinkedIn](https://linkedin.com/in/manvendrax7) · [Book a call](https://cal.com/manvendrakumar/30min) · [Email](mailto:manvendrakumar074@gmail.com)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=mopshyai&color=FF6B35&style=flat-square&label=Profile+Views)
 
